@@ -1,0 +1,13 @@
+config,val_rmse_fold1,val_rmse_fold2,val_rmse_mean,seconds,selected
+"changepoint_prior_scale=0.005, seasonality_prior_scale=0.1, changepoint_range=0.95",1.4353931863165146,1.3630441779733682,1.3992186821449413,0.8,True
+"changepoint_prior_scale=0.005, seasonality_prior_scale=10.0, changepoint_range=0.95",1.4304803616999109,1.3718989958945293,1.4011896787972202,0.7,False
+"changepoint_prior_scale=0.05, seasonality_prior_scale=10.0, changepoint_range=0.8",1.4565811758516123,1.3807447918768712,1.4186629838642417,1.0,False
+"changepoint_prior_scale=0.05, seasonality_prior_scale=0.1, changepoint_range=0.8",1.4602486334432176,1.378103935918709,1.4191762846809635,0.9,False
+"changepoint_prior_scale=0.005, seasonality_prior_scale=10.0, changepoint_range=0.8",1.4807470278242962,1.362685540320654,1.421716284072475,0.8,False
+"changepoint_prior_scale=0.005, seasonality_prior_scale=0.1, changepoint_range=0.8",1.4927698943922587,1.3715245176103696,1.4321472060013143,3.1,False
+"changepoint_prior_scale=0.5, seasonality_prior_scale=10.0, changepoint_range=0.8",1.492498685594703,1.4995354000954038,1.4960170428450534,1.0,False
+"changepoint_prior_scale=0.5, seasonality_prior_scale=0.1, changepoint_range=0.8",1.4946970329790206,1.505826885355396,1.5002619591672084,0.9,False
+"changepoint_prior_scale=0.05, seasonality_prior_scale=0.1, changepoint_range=0.95",2.2238589843397962,4.985373788208931,3.6046163862743636,0.9,False
+"changepoint_prior_scale=0.05, seasonality_prior_scale=10.0, changepoint_range=0.95",2.069061086957968,5.1452961748340735,3.607178630896021,0.9,False
+"changepoint_prior_scale=0.5, seasonality_prior_scale=10.0, changepoint_range=0.95",3.094047545389566,5.21734305355097,4.155695299470269,0.9,False
+"changepoint_prior_scale=0.5, seasonality_prior_scale=0.1, changepoint_range=0.95",3.660344701038407,4.692980927008879,4.1766628140236435,1.1,False

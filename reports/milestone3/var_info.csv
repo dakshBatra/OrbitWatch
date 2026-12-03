@@ -1,0 +1,7 @@
+,value
+order,12
+granger_F,5.958930396866066
+granger_p (F10.7 -> altitude),4.3300169085224045e-10
+granger_p (altitude -> F10.7),0.4512043118214948
+stable,True
+cum_irf_26w_km_per_sfu,0.01432410331284079

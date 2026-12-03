@@ -1,0 +1,35 @@
+quantity,value
+drag_km_per_month,1.3819978538278328
+current_f107_sfu,112.77654320987654
+altitude_now_km,419.8895926873547
+as_of,2026-10-18
+plan_burns_12_months,4
+burns_per_year_2km,8.291306112198027
+months_to_200km_average sun,36.4
+months_to_200km_now (113 sfu),40.1
+months_to_200km_solar maximum,20.8
+months_to_200km_solar minimum,123.6
+months_to_250km_average sun,35.3
+months_to_250km_now (113 sfu),38.9
+months_to_250km_solar maximum,19.9
+months_to_250km_solar minimum,120.9
+months_to_300km_average sun,32.6
+months_to_300km_now (113 sfu),36.0
+months_to_300km_solar maximum,17.9
+months_to_300km_solar minimum,113.7
+months_to_350km_average sun,26.2
+months_to_350km_now (113 sfu),29.0
+months_to_350km_solar maximum,13.9
+months_to_350km_solar minimum,94.2
+months_to_380km_average sun,18.6
+months_to_380km_now (113 sfu),20.7
+months_to_380km_solar maximum,9.6
+months_to_380km_solar minimum,68.8
+decay_km_per_month_2016,0.8591035078787879
+reboosts_2016,8
+mean_f107_sfu_2016,88.78551912568307
+total_raise_km_2016,13.738999999999999
+decay_km_per_month_2025,2.2949091140845073
+reboosts_2025,14
+mean_f107_sfu_2025,154.23726027397262
+total_raise_km_2025,32.275

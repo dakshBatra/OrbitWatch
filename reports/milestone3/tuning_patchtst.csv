@@ -1,0 +1,5 @@
+config,val_rmse_fold1,val_rmse_fold2,val_rmse_mean,seconds,selected
+"lookback=52, patch=8, d_model=32, heads=4, layers=2, dropout=0.2, lr=0.001",2.6974432983056875,1.2229992067175375,1.9602212525116125,30.3,True
+"lookback=52, patch=16, d_model=32, heads=4, layers=2, dropout=0.2, lr=0.001",4.312676386872603,1.422630242893198,2.8676533148829004,32.5,False
+"lookback=104, patch=16, d_model=32, heads=4, layers=2, dropout=0.2, lr=0.001",16.295573296739065,7.45885732296693,11.877215309852996,10.1,False
+"lookback=104, patch=8, d_model=32, heads=4, layers=2, dropout=0.2, lr=0.001",16.304468787937587,7.815034144334282,12.059751466135936,39.4,False

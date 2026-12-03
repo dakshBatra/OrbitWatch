@@ -1,0 +1,5 @@
+,value
+best_model,SeasonalityMotif
+best_params,"{'window': 10, 'point_method': 'median', 'distance_metric': 'mse', 'k': 100, 'datepart_method': 'expanded', 'independent': False}"
+transforms,"Constraint, AlignLastValue"
+n_models,771

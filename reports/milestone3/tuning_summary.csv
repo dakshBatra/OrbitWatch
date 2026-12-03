@@ -1,0 +1,6 @@
+model,default_config,default_val_rmse,tuned_config,tuned_val_rmse,default_test_rmse,tuned_test_rmse
+XGBoost,"n_lags=13, max_depth=6, learning_rate=0.3, n_estimators=100",1.7356962229407236,"n_lags=8, max_depth=5, learning_rate=0.1, n_estimators=300",1.4093529371356264,1.7875205144998598,1.0170659661368058
+LSTM,"lookback=52, hidden=64, layers=1, dropout=0.0, lr=0.001",1.5981584103059454,"lookback=26, hidden=64, layers=1, dropout=0.1, lr=0.002",1.3808494362615527,1.5366258599667897,2.5084644437968517
+GRU,"lookback=52, hidden=64, layers=1, dropout=0.0, lr=0.001",1.4252305343951284,"lookback=52, hidden=64, layers=1, dropout=0.1, lr=0.002",1.4352990253710676,2.8135971273562945,2.731045951115668
+PatchTST,"lookback=104, patch=16, d_model=64, heads=4, layers=3, dropout=0.0, lr=0.001",9.17476766378947,"lookback=52, patch=8, d_model=32, heads=4, layers=2, dropout=0.2, lr=0.001",1.9602212525116125,3.045715748286517,1.8337134325280269
+Prophet (tuned),"changepoint_prior_scale=0.05, seasonality_prior_scale=10.0, changepoint_range=0.9",1.4005653977892307,"changepoint_prior_scale=0.005, seasonality_prior_scale=0.1, changepoint_range=0.95",1.3992186821449413,2.7286118918631423,3.143652835261558

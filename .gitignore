@@ -1,0 +1,20 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+.claude/
+# Space-Track data: personal download, redistribution restricted
+data/*.csv
+data/*.txt
+data/*.tle
+data/external/
+!data/README.md
+# Reports: only the saved model results and figures the app reads
+reports/*
+!reports/.gitkeep
+!reports/milestone2/
+!reports/milestone3/
+reports/**/run_log.txt
+# Course submission files
+submission/

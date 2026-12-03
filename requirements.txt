@@ -1,0 +1,17 @@
+streamlit>=1.46
+pandas>=2.1
+numpy>=1.26
+plotly>=5.20
+scipy>=1.11
+statsmodels>=0.14.6
+matplotlib>=3.7
+pytest>=8.0
+prophet>=1.1.6
+autots>=0.6.21
+# Milestone 3: deep learning (LSTM, GRU, PatchTST), gradient boosting, volatility models
+torch>=2.9
+xgboost>=2.1
+arch>=8.0
+# Optional: change-point detection on the Reboost Detection page
+#   pip install ruptures
+python-docx>=1.1         # only for scripts/make_synopsis.py

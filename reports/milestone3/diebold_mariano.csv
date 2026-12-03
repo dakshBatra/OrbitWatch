@@ -1,0 +1,16 @@
+model,versus,DM_stat,p_value,verdict
+XGBoost,Persistence,-2.156120554299655,0.03581387594631023,XGBoost significantly better
+XGBoost,VAR,-1.800946041072399,0.07762546551427323,no significant difference
+VAR,Persistence,-2.0413288212516445,0.04640841473678329,VAR significantly better
+PatchTST,Persistence,1.1133564942682872,0.2707753857151606,no significant difference
+PatchTST,VAR,1.8216508506020304,0.07437518171894625,no significant difference
+Ensemble (top 3),Persistence,5.438746881257728,1.5301176261145156e-06,Persistence significantly better
+Ensemble (top 3),VAR,4.19368243237068,0.00010944420535324675,VAR significantly better
+LSTM,Persistence,5.17640798466021,3.861717574430083e-06,Persistence significantly better
+LSTM,VAR,4.5368674542392124,3.496443780404007e-05,VAR significantly better
+AR-GARCH,Persistence,4.853632209689537,1.1869007530601045e-05,Persistence significantly better
+AR-GARCH,VAR,4.518928084643284,3.7143420876427724e-05,VAR significantly better
+GRU,Persistence,6.175573854055922,1.0876491252712548e-07,Persistence significantly better
+GRU,VAR,5.402557663593779,1.7396092568040972e-06,VAR significantly better
+Prophet (tuned),Persistence,7.812198184404031,2.8594672927250814e-10,Persistence significantly better
+Prophet (tuned),VAR,6.952019178135191,6.480568073325218e-09,VAR significantly better

@@ -1,0 +1,8 @@
+,seconds
+XGBoost,37.0
+LSTM,256.8
+GRU,674.9
+PatchTST,215.6
+Prophet (tuned),14.9
+AR-GARCH,4.7
+VAR,0.5

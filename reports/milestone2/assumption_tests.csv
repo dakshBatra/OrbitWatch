@@ -1,0 +1,5 @@
+assumption,test,statistic,p_value,conclusion
+normal errors,Jarque-Bera,436.84926931448393,1.3784355231500992e-95,not normal (reboost jumps)
+independence,"Ljung-Box, 10 lags",44.37840195312865,2.814440835090201e-06,autocorrelated: AR/MA terms justified
+zero drift,t-test on mean change,1.285186484681472,0.19925650521733082,no drift: ARIMA without drift
+no calendar season,Kruskal-Wallis by month,17.17224754960192,0.1028827833065114,no significant monthly effect

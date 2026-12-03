@@ -1,0 +1,17 @@
+,value
+train_start,2016-01-03
+train_end,2025-10-19
+test_start,2025-10-26
+test_end,2026-10-18
+train_weeks,512
+AR_order,"(7, 0, 0)"
+MA_order,"(0, 0, 7)"
+ARMA_order,"(3, 0, 4)"
+ARIMA_order,"(3, 1, 4)"
+SARIMA_seasonal_order,"(1, 0, 0, 52)"
+holt_winters_params,"{'smoothing_level': 1.0, 'smoothing_trend': 0.0, 'smoothing_seasonal': 0.0, 'damping_trend': 0.995}"
+arimax_beta,0.001042512611894737
+arimax_beta_p,0.34586774425903366
+VARIMA_order,"(4, 0)"
+hybrid,"{'train_events': 93, 'decay_km_per_day': 0.0445115522501907, 'mean_jump_km': 1.7225698924731183}"
+notes,"{'ARIMAX / SARIMAX': 'use the observed F10.7 of the test year: a best case, since real forecasts would need predicted flux'}"

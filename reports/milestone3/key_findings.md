@@ -1,0 +1,7 @@
+- **Best advanced model: XGBoost** with RMSE 1.017 km, better than the best classical model VARIMA (1.287 km) by 21%.
+- **XGBoost is also the lowest error of all 23 models** (MAPE 0.194 %).
+- **2 of 8 advanced models beat persistence** (1.446 km), the bar any forecast must clear.
+- **Tuning mattered for 3 of 5 models** (validation error cut by PatchTST 79%, XGBoost 19%, LSTM 14%); the others were already near their best with library defaults.
+- **Reboost weeks are the hard part:** average RMSE 2.21 km in weeks with a burn vs 1.85 km in quiet weeks.
+- **Solar flux does Granger-cause altitude change** at the weekly scale (p < 0.001): past F10.7 adds forecasting information.
+- **Volatility is not constant** (ARCH-LM p < 0.001); AR(4)-EGARCH(1,1), t errors models the burn-driven bursts.
